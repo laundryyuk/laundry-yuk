@@ -19,8 +19,9 @@ echo.
 echo [3/3] Menjalankan Server di http://localhost:5000...
 echo.
 echo Aturan Login:
-echo - Masuk dengan Akun Admin ("admin")    = ADMIN
-echo - Masuk dengan Nomor WhatsApp / HP     = PELANGGAN
+echo - Login menggunakan username dan password yang terdaftar
+echo - Akun User dibuat melalui halaman Register
+echo - Akun Admin diatur melalui konfigurasi di file .env
 echo.
 echo Tekan Ctrl+C untuk menghentikan server.
 echo =========================================================
